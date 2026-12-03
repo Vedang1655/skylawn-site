@@ -70,22 +70,21 @@
   @media(max-width:820px){.topstrip .hide-sm{display:none}.topstrip .wrap{gap:14px}}
   header.site{position:sticky;top:0;z-index:60;background:var(--black);color:#fff;border-bottom:1px solid var(--line-dark)}
   header.site.scrolled{box-shadow:0 10px 30px rgba(0,0,0,.35)}
-  .header-in{display:flex;align-items:center;gap:28px;min-height:var(--header-h)}
+  .header-in{display:flex;align-items:center;gap:18px;min-height:var(--header-h);width:min(1500px,100% - 40px)}
   .logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none;padding:8px 0}
   .logo-mark{width:46px;height:46px;flex:none}
   .logo-text{line-height:1}
   .logo-text strong{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:block}
   .logo-text span{font-size:10.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--yellow);display:block;margin-top:3px}
-  nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
-  nav.main a{text-decoration:none;font-weight:600;font-size:16px;padding:12px 14px;border-radius:6px;color:#f0f0ec;white-space:nowrap}
-  @media(max-width:1300px){nav.main a{padding:12px 9px;font-size:15.5px}.header-call{font-size:16px}.header-in{gap:18px}}
+  nav.main{margin-left:auto;display:flex;align-items:center;gap:2px;min-width:0}
+  nav.main a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 8px;border-radius:6px;color:#f0f0ec;white-space:nowrap}
   nav.main a:hover{background:#222;color:#fff}
-  .header-cta{display:flex;align-items:center;gap:10px;margin-left:8px}
-  .header-call{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:17px;padding:10px 4px;white-space:nowrap}
+  .header-cta{display:flex;align-items:center;gap:8px;margin-left:8px;flex:none}
+  .header-call{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:15.5px;padding:10px 4px;white-space:nowrap}
   .header-call svg{color:var(--yellow)}
-  .header-quote{min-height:48px;padding:10px 18px;white-space:nowrap;font-size:15.5px}
+  .header-quote{min-height:48px;padding:10px 16px;white-space:nowrap;font-size:15px}
   .menu-btn{display:none;margin-left:auto;background:#1e1e1e;color:#fff;border:1px solid var(--line-dark);border-radius:8px;width:48px;height:48px;align-items:center;justify-content:center;cursor:pointer}
-  @media(max-width:1020px){
+  @media(max-width:1540px){
     nav.main,.header-cta{display:none}
     .menu-btn{display:inline-flex}
   }
